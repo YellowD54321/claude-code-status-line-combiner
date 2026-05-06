@@ -1,0 +1,11 @@
+{
+  "name": "status-line-combiner",
+  "version": "1.0.0",
+  "description": "Combines ccstatusline metrics with claude-buddy ASCII art",
+  "scripts": {
+    "start": "bun src/index.ts"
+  },
+  "dependencies": {
+    "ccstatusline": "latest"
+  }
+}
